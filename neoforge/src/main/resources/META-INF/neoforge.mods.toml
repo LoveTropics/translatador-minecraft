@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+license = "Mozilla Public License Version 2.0"
+issueTrackerURL="https://github.com/LoveTropics/translatador-minecraft/issues"
+displayURL="https://lovetropics.org"
+
+[[mods]]
+modId = "translatador_mc"
+version = "0.1.0"
+displayName = "Translatador"
+credits = "The Bergamot project"
+authors = "LoveTropics"
+description = '''Offline machine translation of chat and in-game content.'''
+
+[[mixins]]
+config = "translatador_mc.mixins.json"
+[[mixins]]
+config = "translatador_mc.neoforge.mixins.json"
+
+[[dependencies.translatador_mc]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[2,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.translatador_mc]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21, 1.21.2)"
+ordering = "NONE"
+side = "BOTH"

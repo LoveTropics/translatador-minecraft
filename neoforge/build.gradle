@@ -1,0 +1,50 @@
+plugins {
+    id 'net.neoforged.moddev'
+}
+
+base {
+    archivesName = "$mod_id-neoforge-$minecraft_version"
+}
+
+neoForge {
+    version = neoforge_version
+
+    parchment {
+        minecraftVersion = minecraft_version
+        mappingsVersion = parchment_version
+    }
+
+    runs {
+        configureEach {
+            gameDirectory = rootProject.file('run')
+            logLevel = org.slf4j.event.Level.WARN
+        }
+        client {
+            client()
+            programArguments.addAll '--username', 'Dev###'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet project(':common').sourceSets.main
+            sourceSet project.sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    compileOnly project(':common')
+}
+
+tasks.named('compileJava', JavaCompile) {
+    source project(':common').sourceSets.main.allSource
+}
+
+processResources {
+    from project(':common').sourceSets.main.resources
+}
