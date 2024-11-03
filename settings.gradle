@@ -12,4 +12,4 @@ plugins {
 }
 
 rootProject.name = 'translatador-minecraft'
-include ':common', ':fabric', ':neoforge'
+include ':common', ':neoforge'

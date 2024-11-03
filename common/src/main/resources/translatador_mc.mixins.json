@@ -5,6 +5,10 @@
   "refmap": "translatador_mc.refmap.json",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "chat.FilteredTextMixin",
+    "chat.PlayerChatMessageMixin",
+    "chat.ServerGamePacketListenerImplMixin",
+    "chat.ServerPlayerAccessor"
   ],
   "client": [
   ],

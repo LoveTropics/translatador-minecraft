@@ -1,0 +1,884 @@
+{
+  "nben": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nben/lex.50.50.nben.s2t.bin.gz",
+      "sha256": "a5082e96461e13d22e51535df14cd668f4697bdefc609206a18c66ac9862165e"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nben/model.nben.intgemm.alphas.bin.gz",
+      "sha256": "ccc1633225bc7e8c26f1998b8a436eec55f5262cb1fbf778637d7741390c04dd"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nben/vocab.nben.spm.gz",
+      "sha256": "6e6c78acd1369cc3a9d49abffa33f8ef8b62f24188df00a13f8a32954a449e8c"
+    }
+  },
+  "sren": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sren/lex.50.50.sren.s2t.bin.gz",
+      "sha256": "5bb28dd580aafc4eb6e74f05affbc15406d82a820fccaf41dfe4b0b47136480c"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sren/model.sren.intgemm.alphas.bin.gz",
+      "sha256": "ba4534d2f4ad45bacbdb5f626636471f9861b1c0eaa58b5bff4a4932e2ca8c93"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sren/vocab.sren.spm.gz",
+      "sha256": "5c6355d1a70c2074a36a5c48424d04d2362b8ce54f34ff5ac33c30405d0e2489"
+    }
+  },
+  "fien": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fien/lex.50.50.fien.s2t.bin.gz",
+      "sha256": "d59cdb552065280f6778ecec40bfe317183d411bdf54fb0c7c61d6503391c0fb"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fien/model.fien.intgemm.alphas.bin.gz",
+      "sha256": "c76b72e05993a8a5765784093b36407a41cb40ffac3d4ff08bae9907ca75ae7a"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fien/vocab.fien.spm.gz",
+      "sha256": "6099d88edabb47f84560c50b99fb349cf713a652cd86ebeeb71d94e92bd9fce9"
+    }
+  },
+  "encs": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/encs/lex.50.50.encs.s2t.bin.gz",
+      "sha256": "f67532f25fe6b1866cb6eca52820e1c79153b6428e2fbdd7437c92b3ebee3dc3"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/encs/model.encs.intgemm.alphas.bin.gz",
+      "sha256": "9e798c7df93e6e3fcc2c09e551c220a5dfe2acc95a3604b5b132da6a531d884d"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/encs/vocab.encs.spm.gz",
+      "sha256": "f57b546e3429fba8c39e32cb68d52267b1a4263df747009ff1e8fb91e9479499"
+    }
+  },
+  "enbg": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enbg/lex.50.50.enbg.s2t.bin.gz",
+      "sha256": "eedb954456793b24ff66855d7cf15206d0a34ef3669e01008f2596311e89bd6d"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enbg/model.enbg.intgemm.alphas.bin.gz",
+      "sha256": "19ed0873addfae3eb229f91d31b03f01c8981ce219c60a0fdbcfd3c6e02c0a15"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enbg/vocab.bgen.spm.gz",
+      "sha256": "e10f416799f9041a250fa4188c158c6624293f119868854d1fd2a61a35e9c725"
+    }
+  },
+  "entr": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/entr/lex.50.50.entr.s2t.bin.gz",
+      "sha256": "cf74d4edec0b51affd30a43e6bd2c2274bf4ce7fd54c24fd293db2c5c4bf043d"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/entr/model.entr.intgemm.alphas.bin.gz",
+      "sha256": "52d10136b1a4804879989aa9ee146e83ced75aa0ce2d371b4e582473ed6b9020"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/entr/vocab.entr.spm.gz",
+      "sha256": "01e55973e65a34c5efbdce3968857d4e53998b4bef131c5125a19f8e44d8f87c"
+    }
+  },
+  "zhen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/zhen/lex.50.50.zhen.s2t.bin.gz",
+      "sha256": "8b8a0b9e34c17e15641c6360e899f810a044c65daeadf83d7523d40c8f4d7785"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/zhen/model.zhen.intgemm.alphas.bin.gz",
+      "sha256": "e41165ebdd9fecb02683cfd0b5597789cee5c6e86cc7e72a8a5b8d93b3ace824"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/zhen/vocab.zhen.spm.gz",
+      "sha256": "0c8a87eadd1280284a3fea77b9d42c0ab49ccda283f8c77e91032f20bd94db8d"
+    }
+  },
+  "eten": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/eten/lex.50.50.eten.s2t.bin.gz",
+      "sha256": "042eacd5423466c846df5acdd6471ce36805345907b6a4c61c75734c69ea0863"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/eten/model.eten.intgemm.alphas.bin.gz",
+      "sha256": "0af06d9a125d88ce7d2523bcaf166ba8d9789e1cc5eaa6b7cac0518c1f6d2d2b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/eten/vocab.eten.spm.gz",
+      "sha256": "591f38488dca1518281b918f3e2ef489fae39f1e59400a27bbe66e35718b5182"
+    }
+  },
+  "daen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/daen/lex.50.50.daen.s2t.bin.gz",
+      "sha256": "ab1656c067409541b3bdffd2878f3201ba51de70a42520da870de687ed37c0b8"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/daen/model.daen.intgemm.alphas.bin.gz",
+      "sha256": "483abf1ae01a79f3231f22b5c0aa44b8696fa0d5527801c7588a07ae2700836e"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/daen/vocab.daen.spm.gz",
+      "sha256": "b0055ebdf5291b666c33f15ef41abba6820c09703fff7f6b1fc2726fa10ede73"
+    }
+  },
+  "bgen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/bgen/lex.50.50.bgen.s2t.bin.gz",
+      "sha256": "624ade58201b0967aedaaa2370aca1271429052b78a36240ed7a3a1634271991"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/bgen/model.bgen.intgemm.alphas.bin.gz",
+      "sha256": "f96db7c5a0872c0e10029d685e5ab99a3b74d4df988883434051fb8eb91ff97a"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/bgen/vocab.bgen.spm.gz",
+      "sha256": "57f6db15d760372681e0d21ec5e2acfdafee9c0ffe54e250461d8047f4522398"
+    }
+  },
+  "enlt": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlt/lex.50.50.enlt.s2t.bin.gz",
+      "sha256": "60631b93e158440c391b0cbbbb99303e8ff5608cc5f21ae6f2c8c7d4425a3356"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlt/model.enlt.intgemm.alphas.bin.gz",
+      "sha256": "045cbf513679c0c5599e894d019cf210e49f87d2c3b3899565a819ef71f53ce1"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlt/vocab.enlt.spm.gz",
+      "sha256": "399071739c82e44d8722b558fd6ee6f06183f1f4f165582683230ea5037ce875"
+    }
+  },
+  "enro": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enro/lex.50.50.enro.s2t.bin.gz",
+      "sha256": "a64099f219a6e4eee89085283ace66e8f0171d43b168ba155dffc2fa4dcdc9b1"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enro/model.enro.intgemm.alphas.bin.gz",
+      "sha256": "3596ee3bc1461c96f28edf200f4235fdfd4e0cb8434fa86ad04762d4a10d7a66"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enro/vocab.enro.spm.gz",
+      "sha256": "61a75f040f035844ec5d54edf5f80831cd8ad58bfa539a7e707a7f6a5bd25c63"
+    }
+  },
+  "ruen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ruen/lex.50.50.ruen.s2t.bin.gz",
+      "sha256": "6524f5c898f1fef52992bd2565a6d4acfafb6a4e8dcd6aef237bd888239418a0"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ruen/model.ruen.intgemm.alphas.bin.gz",
+      "sha256": "4a8a7b9b07c9e06a167ec5bf2542528817321516db4edf614fda45011fa8e5d1"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ruen/vocab.ruen.spm.gz",
+      "sha256": "cd70b828e99e4d0c79d48cd56d8579d656c87c1db20bf88883da3085dcbfef75"
+    }
+  },
+  "huen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/huen/lex.50.50.huen.s2t.bin.gz",
+      "sha256": "0e062d80c132f8cee111b85adbef9841f502f73be09b1b6596f31385dfcd0add"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/huen/model.huen.intgemm.alphas.bin.gz",
+      "sha256": "f66a371ab2ba3316b438ae6430a6616469c5ecea307024a07af1205dfd5d716d"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/huen/vocab.huen.spm.gz",
+      "sha256": "97fca39ca82670f3dbb0d5e28a5476cd36a3556bbcced590e6e5de7687013dce"
+    }
+  },
+  "deen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/deen/lex.50.50.deen.s2t.bin.gz",
+      "sha256": "a6225f83acca69994aace7f4b295b31e98c579bb0ce92e41486dec9881c90647"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/deen/model.deen.intgemm.alphas.bin.gz",
+      "sha256": "0c2798a6a42885877b00f3379416e40e7c748975b9e4b8a7765bab9cb6d2b6f6"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/deen/vocab.deen.spm.gz",
+      "sha256": "ad7d4180eb98cae576875518721254e9fa9887cf1702e385c63f76445a5024fa"
+    }
+  },
+  "lven": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lven/lex.50.50.lven.s2t.bin.gz",
+      "sha256": "720f6d513f64275daf17b7a9bf78835a442819fbf2d24ba199a3a1088349cfc0"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lven/model.lven.intgemm.alphas.bin.gz",
+      "sha256": "81d5f3b41f22c1759ce1398769e7732d8eb59b6056d6c46ad915e6ace05c6e01"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lven/vocab.lven.spm.gz",
+      "sha256": "8d4e565e5f39f6e0d5033c4b2fdfc5c1e85a5857f28859765f98ced0366a4a8d"
+    }
+  },
+  "ensv": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensv/lex.50.50.ensv.s2t.bin.gz",
+      "sha256": "0480c83e15f1d2dcee68873eee5fb66c2912884ab2757ff201e6b6ab9be38ed7"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensv/model.ensv.intgemm.alphas.bin.gz",
+      "sha256": "f2fee438e0770428c06a4fa1e938175bf7c37f3a288313c317853b646437eb81"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensv/vocab.ensv.spm.gz",
+      "sha256": "534e7f952f6bb97903301332836bab5d76cbc965592a9f1af77ace05e84e2edf"
+    }
+  },
+  "tren": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/tren/lex.50.50.tren.s2t.bin.gz",
+      "sha256": "e06304247fc4dfd55fcab21bfc9656a28f81fcf8efb2ccb0a5796b296bfeac1b"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/tren/model.tren.intgemm.alphas.bin.gz",
+      "sha256": "0939c2d12325a2f80a92d3c3ddaf718510837d03ee59303aa963b179368ec68a"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/tren/vocab.tren.spm.gz",
+      "sha256": "dfa22c3d15a6bdfb7765edc9e42c77daff8597a9ebe088fe886094ff0baeaef1"
+    }
+  },
+  "enda": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enda/lex.50.50.enda.s2t.bin.gz",
+      "sha256": "c3d79a2ba450f92ec7cb4f38a39d7b3e157417f6fb60d060fa6f3f2c05d31de9"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enda/model.enda.intgemm.alphas.bin.gz",
+      "sha256": "5afaea5545cfc759ad1d2c320d17606e95efcfb0c6e4d9019903ee4c00b8091f"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enda/vocab.enda.spm.gz",
+      "sha256": "2d9ff33c0adfc4a137ba0cc51f64e7886ae92dbd53fd718cce30fb6ec9aa33c2"
+    }
+  },
+  "sven": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sven/lex.50.50.sven.s2t.bin.gz",
+      "sha256": "aedabe4633446cf85b3e2ecc4139b88efed4c5a39b41d2f0d0bb99494c6b950c"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sven/model.sven.intgemm.alphas.bin.gz",
+      "sha256": "5a5351596bc22c517908628924ac63bec5f81e7225c62bf6e42bb7c66cb41987"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sven/vocab.sven.spm.gz",
+      "sha256": "75c1784afa8d4b94d2f6ce064fb2facc2044c3cedfc0fbe25acd85f32b06589e"
+    }
+  },
+  "bsen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/bsen/lex.50.50.bsen.s2t.bin.gz",
+      "sha256": "2c1fd0f331ee05fcabfe1c4b7b2dd3d365c4d7419d5f83f0a1501e96f512d151"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/bsen/model.bsen.intgemm.alphas.bin.gz",
+      "sha256": "cdb0547120258fa07fad3d633e63fd17c961c050f50afa230a17b2d8fbe489f1"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/bsen/vocab.bsen.spm.gz",
+      "sha256": "9e712da2cd6f6cfedc3e7507711d10a651ff64743621b0635dd4eccffebd03f8"
+    }
+  },
+  "enru": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enru/lex.50.50.enru.s2t.bin.gz",
+      "sha256": "6f00f5d955b8b259cb4a78e5badf0958e5fef3ce153fd77a6dea0324518bb1b8"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enru/model.enru.intgemm.alphas.bin.gz",
+      "sha256": "3c6e3ffd275c96a220ae28ddb55b8c2b86b44ffecc1eeb6c8195c1536de4ac74"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enru/vocab.enru.spm.gz",
+      "sha256": "07ed9055319f2adc50a16bc7e636fe1547ab745eb986e40b6384956dc1fc6cfd"
+    }
+  },
+  "iden": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iden/lex.50.50.iden.s2t.bin.gz",
+      "sha256": "029091e65df311e17c7e5a199505372dc3892937046b918ac18695aede08e344"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iden/model.iden.intgemm.alphas.bin.gz",
+      "sha256": "625c237e7d1cdc12b0d9e2e666c0d3b674e13d50461268467aaa0b78c2cc5d93"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iden/vocab.iden.spm.gz",
+      "sha256": "74daf618f0c78d508fda867f30983e9e5679a4e21c4cd42f5dcd5e501448f48e"
+    }
+  },
+  "enit": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enit/lex.50.50.enit.s2t.bin.gz",
+      "sha256": "85e836ec99e93b6ade5f26bb38e260b4677ba22fb86d2e912b383527b6dcfe56"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enit/model.enit.intgemm.alphas.bin.gz",
+      "sha256": "da2be6a5f495ccfa945e2dfede4b14fa96cc85d2725fe2f0833db55ace8ac476"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enit/vocab.enit.spm.gz",
+      "sha256": "b1e1753f9be03fa25f4540f3dd23efc1134a934984f899df2cbdb41d9ce64e89"
+    }
+  },
+  "enes": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enes/lex.50.50.enes.s2t.bin.gz",
+      "sha256": "ada43ef1592f2f8f2ab26125358a814f7704f28ab77829a859846d21630f28fb"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enes/model.enes.intgemm.alphas.bin.gz",
+      "sha256": "2f2cdfb25d855c7c4dd874c2d5d97154339ca9e93c5336c2ec0236415ffcb1ae"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enes/vocab.esen.spm.gz",
+      "sha256": "0148a29b7145e61871846bfda323a9cf70d1e559f14e161d5410423febdeda74"
+    }
+  },
+  "iten": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iten/lex.50.50.iten.s2t.bin.gz",
+      "sha256": "f9c0e038bd876da57866a2938594568d64f4d0e80e9bc6236bc05b226f883c2a"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iten/model.iten.intgemm.alphas.bin.gz",
+      "sha256": "0640cceb304426175ae142fa2293397020ea1111cf559571aa87b2327fb37a02"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/iten/vocab.iten.spm.gz",
+      "sha256": "742acd87cb9e7a6e06f934ae2edb71247f265d7563dde51f2e12245376f0b4cc"
+    }
+  },
+  "enel": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enel/lex.50.50.enel.s2t.bin.gz",
+      "sha256": "e03309c345e05bf23956a9e3d637d65cea1e75f323dbcb958c51cfb58397306a"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enel/model.enel.intgemm.alphas.bin.gz",
+      "sha256": "cfe3af93ed24be241638ff246b716855bfcb7273b7a57c4fb6ac73bbe660479a"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enel/vocab.enel.spm.gz",
+      "sha256": "bfbab13d4ff67e08e98e9203ab0d7efd02fa143614b3244da1902baf47793b26"
+    }
+  },
+  "enet": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enet/lex.50.50.enet.s2t.bin.gz",
+      "sha256": "d7594412b661d2895f415dea04acdce16dcd092922497a6dfc5e543c87946fb9"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enet/model.enet.intgemm.alphas.bin.gz",
+      "sha256": "822765f340a7bf7a9fe36c0ba55841e8e792e48e82d6b4f682f161f0bf6b02c8"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enet/vocab.eten.spm.gz",
+      "sha256": "591f38488dca1518281b918f3e2ef489fae39f1e59400a27bbe66e35718b5182"
+    }
+  },
+  "esen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/esen/lex.50.50.esen.s2t.bin.gz",
+      "sha256": "aa6c3a148854089e9f2b51d8a49fef896fad658dc1b4d8760a0b293254c03fde"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/esen/model.esen.intgemm.alphas.bin.gz",
+      "sha256": "03ef9234003b450b0b94f84d683bd2e215bc0a72db2bdac6ebe503356dfe73c6"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/esen/vocab.esen.spm.gz",
+      "sha256": "0148a29b7145e61871846bfda323a9cf70d1e559f14e161d5410423febdeda74"
+    }
+  },
+  "roen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/roen/lex.50.50.roen.s2t.bin.gz",
+      "sha256": "3b3fdee9bb65fe9053c4a1a5ae2bdfe6a4c251a329bd49b45ea9af8864baf7ea"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/roen/model.roen.intgemm.alphas.bin.gz",
+      "sha256": "217b5a3bf0aed1a2c9c47259159a4ec09fa673bf10049d23fe15902147e66785"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/roen/vocab.roen.spm.gz",
+      "sha256": "0f7ce73533f0c8549d8498c67e2db7502654a462ed81de687ba666dc4cf64706"
+    }
+  },
+  "ennl": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ennl/lex.50.50.ennl.s2t.bin.gz",
+      "sha256": "f6798a31ddc076cf66909920297916c674d7b1e2866e3cbc79066b94d687f54f"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ennl/model.ennl.intgemm.alphas.bin.gz",
+      "sha256": "59afabea0afef874c640964cfba0bfac3f1219894df01fa0603eb2acd81b4637"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ennl/vocab.ennl.spm.gz",
+      "sha256": "eef8a7d0a3275cce8f04496b7f7cb6686c52b6ded490edf5bc9a682b1d6e9a6d"
+    }
+  },
+  "ensl": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensl/lex.50.50.ensl.s2t.bin.gz",
+      "sha256": "4a1396b146d5ed97d17ed2b907ca6151c5cea3478630bfad1c336b9421db99c9"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensl/model.ensl.intgemm.alphas.bin.gz",
+      "sha256": "832a5a23f8aa7b2afccc842699a027d8e0b0f4c0e572fd7d32987284059fc1cc"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ensl/vocab.ensl.spm.gz",
+      "sha256": "d1a0be1b12650e6c970e90b89b1662c9faa6df6ba3b5cb8d4d210e352c1cb0a5"
+    }
+  },
+  "enfr": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfr/lex.50.50.enfr.s2t.bin.gz",
+      "sha256": "ed5eaebf198b787b718b81948ddb184780a559e6eefdb7416fdf405ef3e50576"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfr/model.enfr.intgemm.alphas.bin.gz",
+      "sha256": "f39efbb6ab154967e2762f7c4baa0ff2f2fa08f32bfe5f6d29b787726476e828"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfr/vocab.fren.spm.gz",
+      "sha256": "a6822a172454fcf6acba0c926cde59022e4d525b0052dd8c89fb7bc76a1542e0"
+    }
+  },
+  "slen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/slen/lex.50.50.slen.s2t.bin.gz",
+      "sha256": "d04539070fe124d37c81dfe070cfe385b0fa31109b1ddc022a13266c7a5347e4"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/slen/model.slen.intgemm.alphas.bin.gz",
+      "sha256": "3ba948590644576d716330e8a3cd9ddfd0bdf30de0b8cd554f79354d460da431"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/slen/vocab.slen.spm.gz",
+      "sha256": "5e83f5a768da5c2c9354517c5a14b1a05497af4a76a6a8354baa6fca7dc6568b"
+    }
+  },
+  "enuk": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enuk/lex.50.50.enuk.s2t.bin.gz",
+      "sha256": "2b76818e5a6d946632887132789610a7b2291c44e7103e114346cfba45d4a845"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enuk/model.enuk.intgemm.alphas.bin.gz",
+      "sha256": "22c8fc749d9cd774db3d44fd5794df10437d23cfb629698c87d2b84818917d04"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enuk/vocab.enuk.spm.gz",
+      "sha256": "1d4eae8b7316674e5a06303f9d19553789a8952210c99b0aba48ba292a273e0b"
+    }
+  },
+  "elen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/elen/lex.50.50.elen.s2t.bin.gz",
+      "sha256": "eef43a7471758df2a43f505e5670f3509093ab6a0742a3110d873047cc0913af"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/elen/model.elen.intgemm.alphas.bin.gz",
+      "sha256": "3a1d8af5cdf9ab4ace92dc988f496eb5d4e5c905834aa254b688c95a0fd5863f"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/elen/vocab.elen.spm.gz",
+      "sha256": "076f2f01f855b08870083c569bd264d22e5bee3c35d30a1d16f7c42ae0bfc50f"
+    }
+  },
+  "enfa": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enfa/lex.50.50.enfa.s2t.bin.gz",
+      "sha256": "e9e0885217bc5e4d200ab217d30fd15df1bcd1e938f3f86021ee782feed6f324"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enfa/model.enfa.intgemm.alphas.bin.gz",
+      "sha256": "9eef5c5601c38e020b176639f7b16d4f59b61d3b23368c48841b514087c39beb"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enfa/vocab.enfa.spm.gz",
+      "sha256": "82d0c2e6f52bdebcb9aef4f180b79ff4d74e0b35bfe3b44393111430b880bdf1"
+    }
+  },
+  "caen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/caen/lex.50.50.caen.s2t.bin.gz",
+      "sha256": "e8f1b9054453a0bced8600d67150b4a468c6607b7ba69600a64d29112b998823"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/caen/model.caen.intgemm.alphas.bin.gz",
+      "sha256": "d7a76467335bc45389b695465996eecca6a5613ce8a9f3e4db865b2afad1672b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/caen/vocab.caen.spm.gz",
+      "sha256": "a34751849d5cce1430bafb374105252e2b2f6ace8d7e7e70d1a8c5279644702e"
+    }
+  },
+  "ensk": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/ensk/lex.50.50.ensk.s2t.bin.gz",
+      "sha256": "a5fe3664c297b5efc79f5b4c49986aa64e5b02e90e09723cbd2fde2dd82ae828"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/ensk/model.ensk.intgemm.alphas.bin.gz",
+      "sha256": "2ec5b8a4feb17c3dc8c82235b9fad056f595f558403199d7a5b3da4ec3fa839c"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/ensk/vocab.ensk.spm.gz",
+      "sha256": "fefbf8cfd36ecc95e892509f9db45d1c670c796da211da21285371c7d5ee36c4"
+    }
+  },
+  "plen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/plen/lex.50.50.plen.s2t.bin.gz",
+      "sha256": "9715c1d0d02c6e5cb43c4270a2e19858e87c9140d53aff786f994559d7e1d2e1"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/plen/model.plen.intgemm.alphas.bin.gz",
+      "sha256": "8658d84c0670653cf6523011b047eac38f9d0a7164828aed772272a233ae9a70"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/plen/vocab.plen.spm.gz",
+      "sha256": "71fff1ca0660c28544f5fc856ca8b86f44bd40e7d4de03560f3ae448a12f8ae5"
+    }
+  },
+  "fren": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fren/lex.50.50.fren.s2t.bin.gz",
+      "sha256": "17b933f2b42516ed0d325dd862ee7c50acc74ffc5d2a66059b357b931f788df7"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fren/model.fren.intgemm.alphas.bin.gz",
+      "sha256": "4f5618b93d08bd82bdafc096b5cdfe459e24b263f0a5a23dcf641a070ebb60b5"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/fren/vocab.fren.spm.gz",
+      "sha256": "e90e0e635234445df4defafdea8aff23f8a0d68c73744462c021b5dbff36e55f"
+    }
+  },
+  "isen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/isen/lex.50.50.isen.s2t.bin.gz",
+      "sha256": "0870eca2fee1d6c4a382eb8f23c36c944d91dc93b1b1900dc30f4c4d0abd7712"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/isen/model.isen.intgemm.alphas.bin.gz",
+      "sha256": "3132a1628f32e2ae7a0fa6adf907eae2d5dbd56206425252971242cfc4f6166c"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/isen/vocab.isen.spm.gz",
+      "sha256": "dab6ca0f0d862e33f787a8bf37b91008f793171c13ea4174e69894ff2989e3eb"
+    }
+  },
+  "ende": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ende/lex.50.50.ende.s2t.bin.gz",
+      "sha256": "d6606aecd47624e86721ed4762ba47be07aeb0b2dc004fccd121f2eb1f98bddc"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ende/model.ende.intgemm.alphas.bin.gz",
+      "sha256": "da21fcd90a6caa40a0b246d233c8e5f5ad7aa9a1aa98eece09682820d35bb2a6"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/ende/vocab.deen.spm.gz",
+      "sha256": "9b19fe5ad79c259314f1dbb7b9cbd877ba86d7b1fb61e3fa164cc952f6cfc381"
+    }
+  },
+  "hren": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/hren/lex.50.50.hren.s2t.bin.gz",
+      "sha256": "2537de8fd6f27e31eda0b25d2fd426d1c69e04097ab9020f58b644af635c28a7"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/hren/model.hren.intgemm.alphas.bin.gz",
+      "sha256": "b0c1857d701bca4c42d8daa8debf4fa93bbc1ab0fc5618330c351cb46c3636d5"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/hren/vocab.hren.spm.gz",
+      "sha256": "a8bd79201f937ac6a9d186d851a377b436781e5ac8b7b380de548a2683164e38"
+    }
+  },
+  "faen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/faen/lex.50.50.faen.s2t.bin.gz",
+      "sha256": "0d25f9ddae341873b79d834db9fe5c77578d370981edac5189a9216ccd9b655a"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/faen/model.faen.intgemm.alphas.bin.gz",
+      "sha256": "641b4447be71c24def35d2fcae99cdfcab634a70b52e2a4f07a242630d16b20c"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/faen/vocab.faen.spm.gz",
+      "sha256": "8ecd7649ef77244b6becacdea158c182676ca328a858e6c5dd829ab8419a15bd"
+    }
+  },
+  "csen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/csen/lex.50.50.csen.s2t.bin.gz",
+      "sha256": "aa3a8048e00283e02f7173f775ea92e5d0281d58dd4b014146fc7c7609b3772f"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/csen/model.csen.intgemm.alphas.bin.gz",
+      "sha256": "e45843ca6cac24a7dbb46f18c811a912c0b585882f6566d75a4204f086a7c9df"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/csen/vocab.csen.spm.gz",
+      "sha256": "eac003e770924e8d77d071b65092de29a19a8d04acf157c0b282a2a3b2a91f2e"
+    }
+  },
+  "uken": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/uken/lex.50.50.uken.s2t.bin.gz",
+      "sha256": "86af22d2c43268f87fc5b5ba32485d25defceba5ed38195b27e6c25c44c07ab9"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/uken/model.uken.intgemm.alphas.bin.gz",
+      "sha256": "7cbdd1d664b22e757320ba47f79c7f658d3a581383e1f73868fce83b3fcad3d1"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/uken/vocab.uken.spm.gz",
+      "sha256": "7dbbba94effd24a118ade251686c0cea991217c29123362b36f56ea5f2de6362"
+    }
+  },
+  "lten": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lten/lex.50.50.lten.s2t.bin.gz",
+      "sha256": "1851b00216bd8f6bac64223757fd547bb79e0b99b3a032078dab12f5f27a195e"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lten/model.lten.intgemm.alphas.bin.gz",
+      "sha256": "88fa4bb09798d0f52d67f4f45a8540fdd4727bc1481cedc153dec4dc70ab892b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/lten/vocab.lten.spm.gz",
+      "sha256": "3be489b994ec61caa9ab9a0bd5cd6d5253daacf45f0cf7dcbc2bb56a8c25391c"
+    }
+  },
+  "nlen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/nlen/lex.50.50.nlen.s2t.bin.gz",
+      "sha256": "b4ad562e6ec4b97e25140166ce712822920ebc3445bf3b7fc634f2ada8b404ce"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/nlen/model.nlen.intgemm.alphas.bin.gz",
+      "sha256": "cc8d4e06246e57fa69714ec40dbee3fdda400a117a864076f55bd49937faf23d"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/nlen/vocab.nlen.spm.gz",
+      "sha256": "149400e943a1ff65967c0f250f513ae75e253d8a9cc7664754367f53d875911b"
+    }
+  },
+  "nnen": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nnen/lex.50.50.nnen.s2t.bin.gz",
+      "sha256": "da94ec4e1b149c79cfa02f52b3041461a4d5334fbe69ab6adcaa6b56c04f8679"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nnen/model.nnen.intgemm.alphas.bin.gz",
+      "sha256": "54ede4b47a2505768667938d2f41f480a30bd99ef5bf7fbcf5298bb8172065a2"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/nnen/vocab.nnen.spm.gz",
+      "sha256": "d7f93e11e24510aae532480e46b7f88839f401207dc6b22e3814c5d719997c47"
+    }
+  },
+  "enca": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enca/lex.50.50.enca.s2t.bin.gz",
+      "sha256": "53f721eb8bcdcb01b9a41052ca87d6dcd826bac6ecab7030666664d3869bf1a6"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enca/model.enca.intgemm.alphas.bin.gz",
+      "sha256": "75f760535049c8b210d66b9a6bc180bdf184d34fc7737884ebf34e27898ea28b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enca/vocab.enca.spm.gz",
+      "sha256": "98ff68fa5ce0ae189e8cbbf32d1390d59aafd35d7f90553d2cc42ff89baea35e"
+    }
+  },
+  "sken": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sken/lex.50.50.sken.s2t.bin.gz",
+      "sha256": "08fceba612fbf6f833ab188e1f7125c091656cdca2c886c84fca29e3960ddb16"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sken/model.sken.intgemm.alphas.bin.gz",
+      "sha256": "5825c97bfc80435071da744ef05444119cac81f6bf80eeecd80098c741a04a4b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/sken/vocab.sken.spm.gz",
+      "sha256": "3954450491e4470532267c6af9ae05fc9dfc1a739c7fbea0dc0ea83cc3e1eba4"
+    }
+  },
+  "vien": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/vien/lex.50.50.vien.s2t.bin.gz",
+      "sha256": "46a1a63af1fc0828e34ee23a2b2bc3daecf8ea30681a1b21dcb2461c61d1076f"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/vien/model.vien.intgemm.alphas.bin.gz",
+      "sha256": "30239a051e58cbc0f8e256b46b9234a2a59b714bb09c091897f92786942e9861"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/vien/vocab.vien.spm.gz",
+      "sha256": "cb532c07aeeb22e22f1319b0cff91659e7e8a8bbfd67b18f1eb513d277368474"
+    }
+  },
+  "pten": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/pten/lex.50.50.pten.s2t.bin.gz",
+      "sha256": "591c5f0e825bd45b7878320d817c19e07052c8f07447fbed86e0adcd590992f9"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/pten/model.pten.intgemm.alphas.bin.gz",
+      "sha256": "9a2154a22b49d74fa62ce09a5dbcf0e5bc2653a83c882334b2e7392e8eb6a402"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/pten/vocab.pten.spm.gz",
+      "sha256": "41d51de148610731a8508273636f22430e783a955a2c4d0210ef482ae22764a4"
+    }
+  },
+  "enlv": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlv/lex.50.50.enlv.s2t.bin.gz",
+      "sha256": "27e4133b7768c44ee1210927395c5660b752e4f09769919a8202f304794d2355"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlv/model.enlv.intgemm.alphas.bin.gz",
+      "sha256": "0b302c682bddd5398722ad346db38a300cc87f43d84b472f9555f14a7f041e4a"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enlv/vocab.enlv.spm.gz",
+      "sha256": "bbdb992744748e8ec96d45abf38ebeea3f10f60dffd368c1ab62566e6ed1f6a4"
+    }
+  },
+  "enpt": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpt/lex.50.50.enpt.s2t.bin.gz",
+      "sha256": "e772b2d9f6b328b95a4dd20382b2d0f10c8566af697ce34c68b080eb0b767ae0"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpt/model.enpt.intgemm.alphas.bin.gz",
+      "sha256": "7d32a94b48c6609e076117af40de560e000885f6729056215418f61a31251889"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpt/vocab.enpt.spm.gz",
+      "sha256": "2fa8f20786781f422876374326b4844cad915b3570c7bc390d154129743a6659"
+    }
+  },
+  "enpl": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpl/lex.50.50.enpl.s2t.bin.gz",
+      "sha256": "bf7fe54df8aab3ac9d5052cd491f3c4af3b96dd6860aa57f79f42468b9b60083"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpl/model.enpl.intgemm.alphas.bin.gz",
+      "sha256": "c78f3ab8b6f0d0de72d3a2e6f5a7b725834159b2418f3595cecf31e0c9ee10f3"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enpl/vocab.enpl.spm.gz",
+      "sha256": "bcf8b5c07f923741b35a218712f0618466b849dccfc0d94696e4fbccbdc24c55"
+    }
+  },
+  "mten": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/mten/lex.50.50.mten.s2t.bin.gz",
+      "sha256": "18622b7fddac2fae4f3ad95ff8bcf31453c285a9496c2a9cc01943fb147514b5"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/mten/model.mten.intgemm.alphas.bin.gz",
+      "sha256": "886938832b19b412dac92dba926391e7aa0c33a5eabbf576be0effac6baeab7c"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/mten/vocab.mten.spm.gz",
+      "sha256": "87c489681e2a9e8d402568bf9024e7bc2a7945de4018471b6a78cce27f591678"
+    }
+  },
+  "enid": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enid/lex.50.50.enid.s2t.bin.gz",
+      "sha256": "41853979c81022487542eceed4994078bd144c63fff84a421616f3cc8f3162c1"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enid/model.enid.intgemm.alphas.bin.gz",
+      "sha256": "08bf854041ee20e955c013f17d86ae562b29388304151071e176b579e78fb0be"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enid/vocab.enid.spm.gz",
+      "sha256": "49af04de6f0e3c21afcb274e7a6931c8f9efae38932e2671b692bf1b6f6d279b"
+    }
+  },
+  "enhr": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enhr/lex.50.50.enhr.s2t.bin.gz",
+      "sha256": "41838505cd67e7cb3ce2d1dd7eae995b74c50af3e26a688154f95914122ccfbb"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enhr/model.enhr.intgemm.alphas.bin.gz",
+      "sha256": "2a2df3ec36a53804751e182dd6fac77c022e3b660bb068157d2cf30d835ee6e1"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enhr/vocab.enhr.spm.gz",
+      "sha256": "f3f17acc0672043521abef28d542fe88d3bd6ee1145d7b3f0341cff92344efed"
+    }
+  },
+  "enhu": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enhu/lex.50.50.enhu.s2t.bin.gz",
+      "sha256": "2e772530488279637728c08534d132dd3ff5ca4c68bc49d199e340b435da92ee"
+    },
+    "status": "development",
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enhu/model.enhu.intgemm.alphas.bin.gz",
+      "sha256": "0b4fa8fd34dc2f34fa0c147dfb0a498467b6c8920b55a720d2787a6e2e425e6b"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/dev/enhu/vocab.enhu.spm.gz",
+      "sha256": "5359b6d33dc95020092700347b4ebe859ece3a13803367e405dcc464b09146de"
+    }
+  },
+  "enfi": {
+    "short_list": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfi/lex.50.50.enfi.s2t.bin.gz",
+      "sha256": "bd9352a7f65ab4f9118bcb0030bbb05649be8ed4e27c979e7cf5a9960d61c1be"
+    },
+    "model": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfi/model.enfi.intgemm.alphas.bin.gz",
+      "sha256": "0de670dc827b6da57d444ba91ae9852f3f349b81a999fe813707c905e3d69b56"
+    },
+    "source_vocab": {
+      "url": "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/models/prod/enfi/vocab.enfi.spm.gz",
+      "sha256": "6d15652423389f7889f388c48de7f4ce435df5bc878967871e580c63be314fe1"
+    }
+  }
+}

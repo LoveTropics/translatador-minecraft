@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "translatador_mc:font/language/generic.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE000"]
+    },
+    {
+      "type": "bitmap",
+      "file": "translatador_mc:font/language/en.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "translatador_mc:font/language/es.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "translatador_mc:font/language/fr.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "translatador_mc:font/language/sv.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": ["\uE004"]
+    }
+  ]
+}
