@@ -19,6 +19,11 @@ dependencies {
     modImplementation "net.fabricmc.fabric-api:fabric-api:$fabric_version"
     implementation 'com.google.code.findbugs:jsr305:3.0.1'
 
+    implementation include("org.lovetropics:translatador:$rootProject.ext.translatadorVersion")
+    rootProject.ext.translatadorNatives.each { final classifier ->
+        implementation include("org.lovetropics:translatador:$rootProject.ext.translatadorVersion:$classifier")
+    }
+
     modRuntimeOnly "com.terraformersmc:modmenu:$modmenu_version"
 }
 

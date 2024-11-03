@@ -1,9 +1,19 @@
 plugins {
+    id 'io.github.goooler.shadow'
     id 'net.neoforged.moddev'
 }
 
 base {
     archivesName = "$mod_id-neoforge-$minecraft_version"
+}
+
+configurations {
+    shade
+    implementation.extendsFrom shade
+    additionalRuntimeClasspath.extendsFrom shade
+    shadeNative
+    runtimeOnly.extendsFrom shadeNative
+    additionalRuntimeClasspath.extendsFrom shadeNative
 }
 
 neoForge {
@@ -39,6 +49,11 @@ neoForge {
 
 dependencies {
     compileOnly project(':common')
+
+    shade "org.lovetropics:translatador:$rootProject.ext.translatadorVersion"
+    rootProject.ext.translatadorNatives.each { final classifier ->
+        shadeNative "org.lovetropics:translatador:$rootProject.ext.translatadorVersion:$classifier"
+    }
 }
 
 tasks.named('compileJava', JavaCompile) {
@@ -47,4 +62,17 @@ tasks.named('compileJava', JavaCompile) {
 
 processResources {
     from project(':common').sourceSets.main.resources
+}
+
+shadowJar {
+    configurations = [project.configurations.shade, project.configurations.shadeNative]
+    archiveClassifier = ''
+}
+
+tasks.named('jar', Jar).configure {
+    archiveClassifier = 'slim'
+}
+
+tasks.named('build').configure {
+    dependsOn shadowJar
 }

@@ -1,7 +1,13 @@
 plugins {
     id 'net.neoforged.moddev' version '2.0.42-beta' apply false
     id 'fabric-loom' version '1.8-SNAPSHOT' apply false
+    id 'io.github.goooler.shadow' version '8.1.8' apply false
     id 'org.jetbrains.gradle.plugin.idea-ext' version '1.1.7'
+}
+
+ext {
+    translatadorVersion = '0.1.1'
+    translatadorNatives = ['native-windows', 'native-windows-arm64', 'native-linux', 'native-linux-arm64', 'native-macos']
 }
 
 tasks.register('generateModManifests') {
@@ -57,6 +63,10 @@ subprojects {
     repositories {
         mavenCentral()
         maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+        maven {
+            url = 'https://maven.gegy.dev/'
+            content { includeGroup 'org.lovetropics' }
+        }
         maven {
             url = 'https://maven.terraformersmc.com/releases'
             content { includeGroup 'com.terraformersmc' }
