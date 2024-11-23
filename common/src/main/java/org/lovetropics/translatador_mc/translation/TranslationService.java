@@ -92,8 +92,15 @@ public class TranslationService implements AutoCloseable {
         } else {
             return translateDirect(inputBatch, source, pivotLanguage)
                     .thenCompose(pivotBatch -> translateDirect(pivotBatch, pivotLanguage, target)
-                            .whenComplete((b, t) -> pivotBatch.close())
+                            .whenComplete((b, t) -> closeSafe(pivotBatch))
                     );
+        }
+    }
+
+    // TODO: HACK
+    private static void closeSafe(final TranslationBatch pivotBatch) {
+        if (pivotBatch != NO_RESULT) {
+            pivotBatch.close();
         }
     }
 
@@ -115,7 +122,7 @@ public class TranslationService implements AutoCloseable {
                 futures.put(target, translateBatch(pivotBatch, pivotLanguage, target));
             }
             return CompletableFuture.allOf(futures.values().toArray(new CompletableFuture[0]))
-                    .whenComplete((v, t) -> pivotBatch.close())
+                    .whenComplete((v, t) -> closeSafe(pivotBatch))
                     .thenApply(unused -> {
                         final Map<LanguageCode, String> translations = new EnumMap<>(LanguageCode.class);
                         for (final LanguageCode target : targets) {
