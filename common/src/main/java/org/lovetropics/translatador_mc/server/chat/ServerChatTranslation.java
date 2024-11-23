@@ -40,6 +40,7 @@ public class ServerChatTranslation {
             return TranslatadorMod.translationService().translateMulti(message, sourceLanguage, targetLanguages)
                     .thenApply(translations -> Optional.of(new TranslationInfo(sourceLanguage, translations)));
         } catch (Exception e) {
+            System.err.println("Caught an exception while translating. Message: " + message + " Exception: " + e.getMessage());
             return CompletableFuture.completedFuture(Optional.empty());
         }
     }
