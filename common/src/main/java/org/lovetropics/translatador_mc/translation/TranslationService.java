@@ -62,7 +62,7 @@ public class TranslationService implements AutoCloseable {
     private ModelHolder loadModel(final ModelRepository modelRepository, final LanguagePair languagePair) {
         final CompletableFuture<ModelData> future = modelRepository.load(languagePair);
         if (future == null) {
-            return ModelHolder.NONE;
+            return ModelHolder.createEmpty();
         }
         return new ModelHolder(executor, future.handleAsync((modelData, throwable) -> {
             if (throwable != null) {
@@ -149,11 +149,6 @@ public class TranslationService implements AutoCloseable {
     }
 
     private static class ModelHolder implements AutoCloseable {
-        public static final ModelHolder NONE = new ModelHolder(
-                MoreExecutors.directExecutor(),
-                CompletableFuture.completedFuture(Optional.empty())
-        );
-
         private final Executor executor;
         // Ensure sequential access to the model, and enforce that the model can only be closed once no longer in use
         @Nullable
@@ -164,9 +159,14 @@ public class TranslationService implements AutoCloseable {
             this.modelFuture = modelFuture;
         }
 
+        public static ModelHolder createEmpty() {
+            return new ModelHolder(MoreExecutors.directExecutor(), CompletableFuture.completedFuture(Optional.empty()));
+        }
+
         public synchronized CompletableFuture<TranslationBatch> translate(final TranslationBatch batch) {
             if (modelFuture == null) {
-                throw new IllegalStateException("ModelHolder has been closed");
+                LOGGER.error("ModelHolder has already been closed");
+                return CompletableFuture.completedFuture(NO_RESULT);
             }
             if (batch == NO_RESULT) {
                 return CompletableFuture.completedFuture(NO_RESULT);
