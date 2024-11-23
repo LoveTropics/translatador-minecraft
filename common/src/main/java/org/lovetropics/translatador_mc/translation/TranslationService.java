@@ -145,6 +145,7 @@ public class TranslationService implements AutoCloseable {
     public void close() {
         modelCache.invalidateAll();
         executor.shutdown();
+        System.out.println("TranslationService shut down");
     }
 
     private static class ModelHolder implements AutoCloseable {

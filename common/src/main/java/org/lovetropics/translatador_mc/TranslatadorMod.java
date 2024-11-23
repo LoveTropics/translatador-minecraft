@@ -27,6 +27,7 @@ public class TranslatadorMod {
         final Path modDirectory = gameDirectory.resolve("mods").resolve("translatador");
         final ModelRepository modelRepository = new ModelRepository(modDirectory.resolve("models"));
         translationService = new TranslationService(LanguageCode.UNIVERSAL_PIVOT, modelRepository);
+        System.out.println("TranslationService initialized");
     }
 
     public static TranslationService translationService() {
