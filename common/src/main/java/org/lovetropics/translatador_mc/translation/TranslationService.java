@@ -17,10 +17,10 @@ import org.slf4j.Logger;
 
 import javax.annotation.Nullable;
 import java.time.Duration;
-import java.util.Collection;
 import java.util.EnumMap;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;
 import java.util.concurrent.ExecutorService;
@@ -88,20 +88,12 @@ public class TranslationService implements AutoCloseable {
             return CompletableFuture.completedFuture(TranslationBatch.plainCopyOf(inputBatch));
         }
         if (source == pivotLanguage || target == pivotLanguage) {
-            return translateDirect(inputBatch, source, target).exceptionally(t -> NO_RESULT);
+            return translateDirect(inputBatch, source, target);
         } else {
             return translateDirect(inputBatch, source, pivotLanguage)
                     .thenCompose(pivotBatch -> translateDirect(pivotBatch, pivotLanguage, target)
-                            .whenComplete((b, t) -> closeSafe(pivotBatch))
-                    )
-                    .exceptionally(t -> NO_RESULT);
-        }
-    }
-
-    // TODO: HACK
-    private static void closeSafe(final TranslationBatch pivotBatch) {
-        if (pivotBatch != NO_RESULT) {
-            pivotBatch.close();
+                            .whenComplete((b, t) -> pivotBatch.close())
+                    );
         }
     }
 
@@ -110,7 +102,7 @@ public class TranslationService implements AutoCloseable {
                 .thenApply(TranslationService::unpackResult);
     }
 
-    public CompletableFuture<Map<LanguageCode, String>> translateMulti(final String string, final LanguageCode source, final Collection<LanguageCode> targets) {
+    public CompletableFuture<Map<LanguageCode, String>> translateMulti(final String string, final LanguageCode source, final Set<LanguageCode> targets) {
         if (targets.isEmpty()) {
             return CompletableFuture.completedFuture(Map.of());
         }
@@ -123,7 +115,7 @@ public class TranslationService implements AutoCloseable {
                 futures.put(target, translateBatch(pivotBatch, pivotLanguage, target));
             }
             return CompletableFuture.allOf(futures.values().toArray(new CompletableFuture[0]))
-                    .whenComplete((v, t) -> closeSafe(pivotBatch))
+                    .whenComplete((v, t) -> pivotBatch.close())
                     .thenApply(unused -> {
                         final Map<LanguageCode, String> translations = new EnumMap<>(LanguageCode.class);
                         for (final LanguageCode target : targets) {

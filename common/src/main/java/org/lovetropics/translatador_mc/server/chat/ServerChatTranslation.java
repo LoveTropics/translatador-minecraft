@@ -1,5 +1,6 @@
 package org.lovetropics.translatador_mc.server.chat;
 
+import it.unimi.dsi.fastutil.objects.ObjectArraySet;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.ChatType;
 import net.minecraft.network.chat.Component;
@@ -13,10 +14,10 @@ import org.lovetropics.translatador_mc.duck.MultiTranslationHolder;
 import org.lovetropics.translatador_mc.translation.LanguageCode;
 
 import javax.annotation.Nullable;
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
 public class ServerChatTranslation {
@@ -34,7 +35,7 @@ public class ServerChatTranslation {
         if (sourceLanguage == null) {
             return CompletableFuture.completedFuture(Optional.empty());
         }
-        final List<LanguageCode> targetLanguages = collectTargetLanguages(sourcePlayer.getServer(), sourceLanguage);
+        final Set<LanguageCode> targetLanguages = collectTargetLanguages(sourcePlayer.getServer(), sourceLanguage);
         return TranslatadorMod.translationService().translateMulti(message, sourceLanguage, targetLanguages)
                 .thenApply(translations -> Optional.of(new TranslationInfo(sourceLanguage, translations)));
     }
@@ -58,15 +59,15 @@ public class ServerChatTranslation {
         return LanguageCode.byPlayer(targetPlayer);
     }
 
-    private static List<LanguageCode> collectTargetLanguages(final MinecraftServer server, @Nullable final LanguageCode sourceLanguage) {
+    private static Set<LanguageCode> collectTargetLanguages(final MinecraftServer server, @Nullable final LanguageCode sourceLanguage) {
         if (TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO != null) {
-            return List.of(TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO);
+            return Set.of(TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO);
         }
         final List<ServerPlayer> players = server.getPlayerList().getPlayers();
         if (players.size() <= 1) {
-            return List.of();
+            return Set.of();
         }
-        final List<LanguageCode> targetLanguages = new ArrayList<>(4);
+        final Set<LanguageCode> targetLanguages = new ObjectArraySet<>(4);
         for (final ServerPlayer player : players) {
             final LanguageCode targetLanguage = LanguageCode.byPlayer(player);
             if (targetLanguage != null && targetLanguage != sourceLanguage) {
