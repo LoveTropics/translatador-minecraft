@@ -88,12 +88,13 @@ public class TranslationService implements AutoCloseable {
             return CompletableFuture.completedFuture(TranslationBatch.plainCopyOf(inputBatch));
         }
         if (source == pivotLanguage || target == pivotLanguage) {
-            return translateDirect(inputBatch, source, target);
+            return translateDirect(inputBatch, source, target).exceptionally(t -> NO_RESULT);
         } else {
             return translateDirect(inputBatch, source, pivotLanguage)
                     .thenCompose(pivotBatch -> translateDirect(pivotBatch, pivotLanguage, target)
                             .whenComplete((b, t) -> closeSafe(pivotBatch))
-                    );
+                    )
+                    .exceptionally(t -> NO_RESULT);
         }
     }
 
