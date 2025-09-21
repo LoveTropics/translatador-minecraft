@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ServerGamePacketListenerImpl.class)
 public class ServerGamePacketListenerImplMixin {
-    @Inject(method = "lambda$handleChat$5", at = @At(value = "HEAD"))
+    @Inject(method = "lambda$handleChat$6", at = @At(value = "HEAD"))
     private void attachTranslationsToChatMessage(final Component decorated, final PlayerChatMessage message, final FilteredText filteredText, final CallbackInfo ci) {
         final TranslationInfo translations = MultiTranslationHolder.getTranslations(filteredText);
         if (translations != null) {

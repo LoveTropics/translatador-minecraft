@@ -106,7 +106,7 @@ public class ServerChatTranslation {
 
         final Style style = Style.EMPTY
                 .withFont(TranslatadorMod.location("language"))
-                .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, info));
+                .withHoverEvent(new HoverEvent.ShowText(info));
         return Component.literal(String.valueOf(symbol)).withStyle(style);
     }
 }

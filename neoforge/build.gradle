@@ -7,15 +7,6 @@ base {
     archivesName = "$mod_id-neoforge-$minecraft_version"
 }
 
-configurations {
-    shade
-    implementation.extendsFrom shade
-    additionalRuntimeClasspath.extendsFrom shade
-    shadeNative
-    runtimeOnly.extendsFrom shadeNative
-    additionalRuntimeClasspath.extendsFrom shadeNative
-}
-
 neoForge {
     version = neoforge_version
 
@@ -45,6 +36,15 @@ neoForge {
             sourceSet project.sourceSets.main
         }
     }
+}
+
+configurations {
+    shade
+    implementation.extendsFrom shade
+    additionalRuntimeClasspath.extendsFrom shade
+    shadeNative
+    runtimeOnly.extendsFrom shadeNative
+    additionalRuntimeClasspath.extendsFrom shadeNative
 }
 
 dependencies {
