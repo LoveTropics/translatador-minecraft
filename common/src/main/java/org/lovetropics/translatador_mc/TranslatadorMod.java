@@ -1,6 +1,11 @@
 package org.lovetropics.translatador_mc;
 
+import com.mojang.brigadier.CommandDispatcher;
+import net.minecraft.commands.CommandBuildContext;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
 import net.minecraft.resources.ResourceLocation;
+import org.lovetropics.translatador_mc.command.TranslatadorCommand;
 import org.lovetropics.translatador_mc.translation.LanguageCode;
 import org.lovetropics.translatador_mc.translation.TranslationService;
 import org.lovetropics.translatador_mc.translation.model.ModelRepository;
@@ -14,8 +19,11 @@ public class TranslatadorMod {
 
     // Debug constants
     @Nullable
-    public static final LanguageCode DEBUG_ALWAYS_TRANSLATE_TO = null;
+    public static LanguageCode debugAlwaysTranslateTo = null;
+    public static boolean isDevelopment;
 
+    @Nullable
+    private static ModelRepository modelRepository;
     @Nullable
     private static TranslationService translationService;
 
@@ -25,9 +33,16 @@ public class TranslatadorMod {
 
     public static void initialize(final Path gameDirectory) {
         final Path modDirectory = gameDirectory.resolve("mods").resolve("translatador");
-        final ModelRepository modelRepository = new ModelRepository(modDirectory.resolve("models"));
+        modelRepository = new ModelRepository(modDirectory.resolve("models"));
         translationService = new TranslationService(LanguageCode.UNIVERSAL_PIVOT, modelRepository);
-        System.out.println("TranslationService initialized");
+    }
+
+    public static void registerCommands(final CommandDispatcher<CommandSourceStack> dispatcher, final CommandBuildContext buildContext, final Commands.CommandSelection selection) {
+        TranslatadorCommand.register(dispatcher);
+    }
+
+    public static ModelRepository modelRepository() {
+        return Objects.requireNonNull(modelRepository, "Model repository has not been initialized");
     }
 
     public static TranslationService translationService() {

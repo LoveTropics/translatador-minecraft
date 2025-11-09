@@ -1,3 +1,4 @@
 {
-  "chat.translatador.translation_info": "This message is machine-translated, and may not be accurate. Original:\n%s"
+  "chat.translatador.translation_info": "This message is machine-translated, and may not be accurate. Original:\n%s",
+  "command.translatador.no_language": "There is no language with the code: '%s'"
 }

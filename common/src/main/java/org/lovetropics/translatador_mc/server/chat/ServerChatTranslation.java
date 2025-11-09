@@ -11,6 +11,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import org.lovetropics.translatador_mc.TranslatadorMod;
 import org.lovetropics.translatador_mc.duck.MultiTranslationHolder;
+import org.lovetropics.translatador_mc.server.BuiltinServerTranslations;
 import org.lovetropics.translatador_mc.translation.LanguageCode;
 
 import javax.annotation.Nullable;
@@ -53,15 +54,15 @@ public class ServerChatTranslation {
     // TODO: We should have a separate preference for players to pick what language they want to see - and allow configuring with commands if not installed locally
     @Nullable
     private static LanguageCode getTargetLanguage(final ServerPlayer targetPlayer) {
-        if (TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO != null) {
-            return TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO;
+        if (TranslatadorMod.debugAlwaysTranslateTo != null) {
+            return TranslatadorMod.debugAlwaysTranslateTo;
         }
         return LanguageCode.byPlayer(targetPlayer);
     }
 
     private static Set<LanguageCode> collectTargetLanguages(final MinecraftServer server, @Nullable final LanguageCode sourceLanguage) {
-        if (TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO != null) {
-            return Set.of(TranslatadorMod.DEBUG_ALWAYS_TRANSLATE_TO);
+        if (TranslatadorMod.debugAlwaysTranslateTo != null) {
+            return Set.of(TranslatadorMod.debugAlwaysTranslateTo);
         }
         final List<ServerPlayer> players = server.getPlayerList().getPlayers();
         if (players.size() <= 1) {
@@ -93,16 +94,18 @@ public class ServerChatTranslation {
         }
         final TranslationInfo info = MultiTranslationHolder.getTranslations(message);
         final LanguageCode originalLanguage = info != null ? info.originalLanguage() : null;
-        final Component decoratedName = Component.empty().append(createTranslationMarker(message.signedContent(), originalLanguage)).append(" ").append(chatType.name());
+        final Component decoratedName = Component.empty().append(createTranslationMarker(targetPlayer, message.signedContent(), originalLanguage)).append(" ").append(chatType.name());
         return new ChatType.Bound(chatType.chatType(), decoratedName, chatType.targetName());
     }
 
-    private static Component createTranslationMarker(final String originalMessage, @Nullable final LanguageCode originalLanguage) {
-        // TODO: Don't use this string for unmodded clients - do server translation?
-        final Component info = Component.translatable("chat.translatador.translation_info", Component.literal(originalMessage).withStyle(ChatFormatting.WHITE))
-                .withStyle(ChatFormatting.GRAY);
+    private static Component createTranslationMarker(final ServerPlayer player, final String originalMessage, @Nullable final LanguageCode originalLanguage) {
+        final Component info = BuiltinServerTranslations.localize(player,
+                Component.translatable("chat.translatador.translation_info",
+                        Component.literal(originalMessage).withStyle(ChatFormatting.WHITE)
+                ).withStyle(ChatFormatting.GRAY)
+        );
 
-        final Character symbol = LANGUAGE_SYMBOLS.getOrDefault(originalLanguage, TRANSLATION_MARKER_SYMBOL);
+        final char symbol = LANGUAGE_SYMBOLS.getOrDefault(originalLanguage, TRANSLATION_MARKER_SYMBOL);
 
         final Style style = Style.EMPTY
                 .withFont(TranslatadorMod.location("language"))

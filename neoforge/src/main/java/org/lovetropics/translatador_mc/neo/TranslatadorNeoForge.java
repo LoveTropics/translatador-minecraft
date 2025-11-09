@@ -1,7 +1,5 @@
 package org.lovetropics.translatador_mc.neo;
 
-import com.mojang.brigadier.CommandDispatcher;
-import net.minecraft.commands.CommandSourceStack;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
@@ -14,6 +12,7 @@ import org.lovetropics.translatador_mc.client.TranslatadorClientMod;
 @Mod(TranslatadorMod.ID)
 public class TranslatadorNeoForge {
     public TranslatadorNeoForge() {
+        TranslatadorMod.isDevelopment = !FMLEnvironment.production;
         TranslatadorMod.initialize(FMLLoader.getGamePath());
         if (FMLEnvironment.dist == Dist.CLIENT) {
             Client.initialize();
@@ -21,14 +20,13 @@ public class TranslatadorNeoForge {
         NeoForge.EVENT_BUS.addListener(this::registerCommands);
     }
 
+    private void registerCommands(final RegisterCommandsEvent event) {
+        TranslatadorMod.registerCommands(event.getDispatcher(), event.getBuildContext(), event.getCommandSelection());
+    }
+
     public static class Client {
         public static void initialize() {
             TranslatadorClientMod.initialize();
         }
-    }
-
-    private void registerCommands(RegisterCommandsEvent event) {
-        CommandDispatcher<CommandSourceStack> dispatcher = event.getDispatcher();
-        TranslatadorCommands.register(dispatcher);
     }
 }
