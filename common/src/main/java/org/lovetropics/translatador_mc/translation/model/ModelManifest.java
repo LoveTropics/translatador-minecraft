@@ -45,8 +45,7 @@ public record ModelManifest(
     }
 
     public static void main(final String[] args) throws IOException, InterruptedException {
-        final URI registryUri = URI.create("https://raw.githubusercontent.com/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89/registry.json");
-        final String baseMediaUri = "https://media.githubusercontent.com/media/mozilla/firefox-translations-models/6d33a2784c8690618eb72cb60ba04ee997830c89";
+        final URI registryUri = URI.create("https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/db/models.json");
 
         final Map<LanguagePair, ModelConfig> models = new HashMap<>();
 
@@ -56,20 +55,24 @@ public record ModelManifest(
                     HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8)
             ).body()).getAsJsonObject();
 
-            for (final Map.Entry<String, JsonElement> entry : registry.entrySet()) {
-                final LanguagePair languagePair = LanguagePair.parse(entry.getKey()).getOrThrow();
-                final JsonObject modelObject = entry.getValue().getAsJsonObject();
+            final String baseMediaUri = registry.get("baseUrl").getAsString();
 
-                final String modelType = modelObject.get("model").getAsJsonObject().get("modelType").getAsString();
-                final String modelBaseUri = baseMediaUri + "/models/" + modelType + "/" + languagePair;
+            for (final Map.Entry<String, JsonElement> entry : registry.getAsJsonObject("models").entrySet()) {
+                // why mozilla, why
+                if(entry.getKey().startsWith("hbs-")) { continue; }
+                if(! entry.getValue().getAsJsonArray().get(0).getAsJsonObject().getAsJsonObject("files").has("vocab")) { continue; }
+                final LanguagePair languagePair = LanguagePair.parse(entry.getKey()).getOrThrow();
+                final JsonObject modelObject = entry.getValue().getAsJsonArray().get(0).getAsJsonObject();
+
+                final String modelType = modelObject.get("releaseStatus").isJsonNull() ? "" : modelObject.get("releaseStatus").getAsString();
 
                 models.put(languagePair, new ModelConfig(
                         "",
-                        loadFile(client, modelBaseUri, modelObject.get("model").getAsJsonObject()),
-                        loadFile(client, modelBaseUri, modelObject.get("vocab").getAsJsonObject()),
+                        loadFile(client, baseMediaUri, modelObject.getAsJsonObject("files").getAsJsonObject("model")),
+                        loadFile(client, baseMediaUri, modelObject.getAsJsonObject("files").getAsJsonObject("vocab")),
                         Optional.empty(),
-                        Optional.of(loadFile(client, modelBaseUri, modelObject.get("lex").getAsJsonObject())),
-                        modelType.equals("prod") ? ModelConfig.Status.PRODUCTION : ModelConfig.Status.DEVELOPMENT
+                        Optional.of(loadFile(client, baseMediaUri, modelObject.getAsJsonObject("files").getAsJsonObject("lexicalShortlist"))),
+                        modelType.equals("Release") ? ModelConfig.Status.PRODUCTION : ModelConfig.Status.DEVELOPMENT
                 ));
             }
         }
@@ -80,9 +83,9 @@ public record ModelManifest(
     }
 
     private static ModelConfig.File loadFile(final HttpClient client, final String baseUri, final JsonObject object) throws IOException, InterruptedException {
-        final String name = object.get("name").getAsString();
+        final String modelPath = object.get("path").getAsString();
 
-        final URI uri = URI.create(baseUri + "/" + name + ".gz");
+        final URI uri = URI.create(baseUri + "/" + modelPath);
         final HttpRequest request = HttpRequest.newBuilder(uri).GET().build();
         final HttpResponse<byte[]> response = client.send(request, HttpResponse.BodyHandlers.ofByteArray());
         final HashCode hash = Hashing.sha256().hashBytes(response.body());
