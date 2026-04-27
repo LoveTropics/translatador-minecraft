@@ -2,7 +2,7 @@ package org.lovetropics.translatador_mc.translation.model;
 
 import com.google.common.hash.Hashing;
 import com.mojang.logging.LogUtils;
-import net.minecraft.Util;
+import net.minecraft.util.Util;
 import org.apache.commons.io.IOUtils;
 import org.lovetropics.translatador_mc.TranslatadorMod;
 import org.lovetropics.translatador_mc.translation.LanguagePair;

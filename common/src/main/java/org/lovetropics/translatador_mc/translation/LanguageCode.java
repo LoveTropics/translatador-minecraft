@@ -1,7 +1,7 @@
 package org.lovetropics.translatador_mc.translation;
 
 import com.google.common.collect.ImmutableMap;
-import net.minecraft.Util;
+import net.minecraft.util.Util;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.StringRepresentable;
 import org.lovetropics.translatador_mc.mixin.chat.ServerPlayerAccessor;

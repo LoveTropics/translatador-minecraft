@@ -36,7 +36,7 @@ public class ServerChatTranslation {
         if (sourceLanguage == null) {
             return CompletableFuture.completedFuture(Optional.empty());
         }
-        final Set<LanguageCode> targetLanguages = collectTargetLanguages(sourcePlayer.getServer(), sourceLanguage);
+        final Set<LanguageCode> targetLanguages = collectTargetLanguages(sourcePlayer.level().getServer(), sourceLanguage);
         return TranslatadorMod.translationService().translateMulti(message, sourceLanguage, targetLanguages)
                 .thenApply(translations -> Optional.of(new TranslationInfo(sourceLanguage, translations)));
     }

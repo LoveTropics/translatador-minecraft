@@ -3,6 +3,10 @@ package org.lovetropics.translatador_mc.command;
 import com.mojang.brigadier.CommandDispatcher;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
+import net.minecraft.server.permissions.Permission;
+import net.minecraft.server.permissions.PermissionLevel;
+import net.minecraft.server.permissions.Permissions;
+import org.apache.commons.compress.archivers.dump.DumpArchiveEntry;
 import org.lovetropics.translatador_mc.TranslatadorMod;
 
 import static net.minecraft.commands.Commands.literal;
@@ -18,7 +22,7 @@ public class TranslatadorCommand {
 
     private static void registerDebug(final CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(literal("translatador").then(literal("debug")
-                .requires(source -> source.hasPermission(Commands.LEVEL_GAMEMASTERS))
+                .requires(source -> source.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
                 .then(literal("force")
                         .then(languageCode("language")
                                 .executes(context -> {

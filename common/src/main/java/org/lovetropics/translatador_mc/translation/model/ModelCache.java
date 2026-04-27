@@ -4,7 +4,7 @@ import com.google.common.hash.HashCode;
 import com.google.common.hash.HashFunction;
 import com.google.common.hash.HashingInputStream;
 import com.google.common.hash.HashingOutputStream;
-import net.minecraft.FileUtil;
+import net.minecraft.util.FileUtil;
 import org.apache.commons.io.function.IOFunction;
 import org.apache.commons.io.input.TeeInputStream;
 

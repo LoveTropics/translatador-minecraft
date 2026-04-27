@@ -8,20 +8,16 @@ base {
 
 neoForge {
     neoFormVersion = neo_form_version
-    parchment {
-        minecraftVersion = minecraft_version
-        mappingsVersion = parchment_version
-    }
 
     ideSyncTask rootProject.tasks.named('generateModManifests')
 }
 
 dependencies {
-    compileOnly 'org.spongepowered:mixin:0.8.5'
-    compileOnly 'io.github.llamalad7:mixinextras-common:0.3.5'
-    annotationProcessor 'io.github.llamalad7:mixinextras-common:0.3.5'
+    compileOnly 'org.spongepowered:mixin:0.8.7'
+    compileOnly 'io.github.llamalad7:mixinextras-common:0.5.4'
+    annotationProcessor 'io.github.llamalad7:mixinextras-common:0.5.4'
 
-    implementation 'com.google.code.findbugs:jsr305:3.0.1'
+    implementation 'com.github.spotbugs:spotbugs-annotations:4.9.8'
 
     implementation "org.lovetropics:translatador:$rootProject.ext.translatadorVersion"
 }

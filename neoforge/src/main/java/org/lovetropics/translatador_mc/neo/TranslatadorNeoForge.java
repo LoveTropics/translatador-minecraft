@@ -12,9 +12,9 @@ import org.lovetropics.translatador_mc.client.TranslatadorClientMod;
 @Mod(TranslatadorMod.ID)
 public class TranslatadorNeoForge {
     public TranslatadorNeoForge() {
-        TranslatadorMod.isDevelopment = !FMLEnvironment.production;
-        TranslatadorMod.initialize(FMLLoader.getGamePath());
-        if (FMLEnvironment.dist == Dist.CLIENT) {
+        TranslatadorMod.isDevelopment = !FMLEnvironment.isProduction();
+        TranslatadorMod.initialize(FMLLoader.getCurrent().getGameDir());
+        if (FMLEnvironment.getDist() == Dist.CLIENT) {
             Client.initialize();
         }
         NeoForge.EVENT_BUS.addListener(this::registerCommands);
