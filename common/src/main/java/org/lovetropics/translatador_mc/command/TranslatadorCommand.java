@@ -22,7 +22,7 @@ public class TranslatadorCommand {
 
     private static void registerDebug(final CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(literal("translatador").then(literal("debug")
-                .requires(source -> source.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
+                .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
                 .then(literal("force")
                         .then(languageCode("language")
                                 .executes(context -> {

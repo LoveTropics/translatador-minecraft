@@ -4,6 +4,7 @@ import it.unimi.dsi.fastutil.objects.ObjectArraySet;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.ChatType;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.HoverEvent;
 import net.minecraft.network.chat.PlayerChatMessage;
 import net.minecraft.network.chat.Style;
@@ -106,7 +107,7 @@ public class ServerChatTranslation {
         final char symbol = LANGUAGE_SYMBOLS.getOrDefault(originalLanguage, TRANSLATION_MARKER_SYMBOL);
 
         final Style style = Style.EMPTY
-                .withFont(TranslatadorMod.location("language"))
+                .withFont(new FontDescription.Resource(TranslatadorMod.id("language")))
                 .withHoverEvent(new HoverEvent.ShowText(info));
         return Component.literal(String.valueOf(symbol)).withStyle(style);
     }

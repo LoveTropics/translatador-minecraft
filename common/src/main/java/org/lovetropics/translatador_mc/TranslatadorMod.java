@@ -4,7 +4,6 @@ import com.mojang.brigadier.CommandDispatcher;
 import net.minecraft.commands.CommandBuildContext;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
-import net.minecraft.network.chat.FontDescription;
 import net.minecraft.resources.Identifier;
 import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.command.TranslatadorCommand;
@@ -25,10 +24,8 @@ public class TranslatadorMod {
     private static @Nullable ModelRepository modelRepository;
     private static @Nullable TranslationService translationService;
 
-    public static FontDescription location(final String path) {
-        return new FontDescription.Resource(
-                Identifier.fromNamespaceAndPath(ID, path)
-        );
+    public static Identifier id(final String path) {
+        return Identifier.fromNamespaceAndPath(ID, path);
     }
 
     public static void initialize(final Path gameDirectory) {
