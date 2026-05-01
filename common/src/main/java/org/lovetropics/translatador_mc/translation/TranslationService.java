@@ -7,6 +7,7 @@ import com.google.common.util.concurrent.MoreExecutors;
 import com.google.common.util.concurrent.ThreadFactoryBuilder;
 import com.mojang.logging.LogUtils;
 import net.minecraft.util.StringUtil;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador.ModelException;
 import org.lovetropics.translatador.TranslationBatch;
 import org.lovetropics.translatador.TranslationException;
@@ -15,7 +16,6 @@ import org.lovetropics.translatador_mc.translation.model.ModelData;
 import org.lovetropics.translatador_mc.translation.model.ModelRepository;
 import org.slf4j.Logger;
 
-import javax.annotation.Nullable;
 import java.time.Duration;
 import java.util.EnumMap;
 import java.util.Map;
@@ -150,8 +150,7 @@ public class TranslationService implements AutoCloseable {
     private static class ModelHolder implements AutoCloseable {
         private final Executor executor;
         // Ensure sequential access to the model, and enforce that the model can only be closed once no longer in use
-        @Nullable
-        private CompletableFuture<Optional<TranslationModel>> modelFuture;
+        private @Nullable CompletableFuture<Optional<TranslationModel>> modelFuture;
 
         public ModelHolder(final Executor executor, final CompletableFuture<Optional<TranslationModel>> modelFuture) {
             this.executor = executor;

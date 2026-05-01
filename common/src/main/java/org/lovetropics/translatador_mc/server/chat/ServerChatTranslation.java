@@ -9,12 +9,12 @@ import net.minecraft.network.chat.PlayerChatMessage;
 import net.minecraft.network.chat.Style;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.TranslatadorMod;
 import org.lovetropics.translatador_mc.duck.MultiTranslationHolder;
 import org.lovetropics.translatador_mc.server.BuiltinServerTranslations;
 import org.lovetropics.translatador_mc.translation.LanguageCode;
 
-import javax.annotation.Nullable;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -41,8 +41,7 @@ public class ServerChatTranslation {
                 .thenApply(translations -> Optional.of(new TranslationInfo(sourceLanguage, translations)));
     }
 
-    @Nullable
-    private static String getTranslationFor(final ServerPlayer targetPlayer, final PlayerChatMessage message) {
+    private static @Nullable String getTranslationFor(final ServerPlayer targetPlayer, final PlayerChatMessage message) {
         final LanguageCode targetLanguage = getTargetLanguage(targetPlayer);
         if (targetLanguage != null) {
             final TranslationInfo info = MultiTranslationHolder.getTranslations(message);
@@ -52,15 +51,14 @@ public class ServerChatTranslation {
     }
 
     // TODO: We should have a separate preference for players to pick what language they want to see - and allow configuring with commands if not installed locally
-    @Nullable
-    private static LanguageCode getTargetLanguage(final ServerPlayer targetPlayer) {
+    private static @Nullable LanguageCode getTargetLanguage(final ServerPlayer targetPlayer) {
         if (TranslatadorMod.debugAlwaysTranslateTo != null) {
             return TranslatadorMod.debugAlwaysTranslateTo;
         }
         return LanguageCode.byPlayer(targetPlayer);
     }
 
-    private static Set<LanguageCode> collectTargetLanguages(final MinecraftServer server, @Nullable final LanguageCode sourceLanguage) {
+    private static Set<LanguageCode> collectTargetLanguages(final MinecraftServer server, final @Nullable LanguageCode sourceLanguage) {
         if (TranslatadorMod.debugAlwaysTranslateTo != null) {
             return Set.of(TranslatadorMod.debugAlwaysTranslateTo);
         }
@@ -98,7 +96,7 @@ public class ServerChatTranslation {
         return new ChatType.Bound(chatType.chatType(), decoratedName, chatType.targetName());
     }
 
-    private static Component createTranslationMarker(final ServerPlayer player, final String originalMessage, @Nullable final LanguageCode originalLanguage) {
+    private static Component createTranslationMarker(final ServerPlayer player, final String originalMessage, final @Nullable LanguageCode originalLanguage) {
         final Component info = BuiltinServerTranslations.localize(player,
                 Component.translatable("chat.translatador.translation_info",
                         Component.literal(originalMessage).withStyle(ChatFormatting.WHITE)

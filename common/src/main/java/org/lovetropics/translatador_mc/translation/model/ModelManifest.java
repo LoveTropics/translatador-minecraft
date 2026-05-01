@@ -9,9 +9,9 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.JsonOps;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.translation.LanguagePair;
 
-import javax.annotation.Nullable;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -92,8 +92,7 @@ public record ModelManifest(
         return new ModelConfig.File(uri, hash);
     }
 
-    @Nullable
-    public ModelConfig getModel(final LanguagePair languagePair) {
+    public @Nullable ModelConfig getModel(final LanguagePair languagePair) {
         return models.get(languagePair);
     }
 }

@@ -1,12 +1,11 @@
 package org.lovetropics.translatador_mc.translation.model;
 
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador.ModelException;
 import org.lovetropics.translatador.Translatador;
 import org.lovetropics.translatador.TranslationModel;
 
-import javax.annotation.Nullable;
-
-public record ModelData(@Nullable String yamlConfig, byte[] model, byte[] sourceVocab, @Nullable byte[] targetVocab, @Nullable byte[] shortList) {
+public record ModelData(@Nullable String yamlConfig, byte[] model, byte[] sourceVocab, byte @Nullable[] targetVocab, byte @Nullable[] shortList) {
     public TranslationModel create() throws ModelException {
         final Translatador.Builder builder = Translatador.builder().model(model);
         if (yamlConfig != null) {

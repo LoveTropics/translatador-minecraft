@@ -2,9 +2,8 @@ package org.lovetropics.translatador_mc.duck;
 
 import net.minecraft.network.chat.PlayerChatMessage;
 import net.minecraft.server.network.FilteredText;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.server.chat.TranslationInfo;
-
-import javax.annotation.Nullable;
 
 public interface MultiTranslationHolder {
     static void setTranslations(final PlayerChatMessage message, final TranslationInfo translations) {
@@ -15,18 +14,15 @@ public interface MultiTranslationHolder {
         ((MultiTranslationHolder) (Object) filteredText).trl$setTranslations(translations);
     }
 
-    @Nullable
-    static TranslationInfo getTranslations(final PlayerChatMessage message) {
+    static @Nullable TranslationInfo getTranslations(final PlayerChatMessage message) {
         return ((MultiTranslationHolder) (Object) message).trl$getTranslations();
     }
 
-    @Nullable
-    static TranslationInfo getTranslations(final FilteredText filteredText) {
+    static @Nullable TranslationInfo getTranslations(final FilteredText filteredText) {
         return ((MultiTranslationHolder) (Object) filteredText).trl$getTranslations();
     }
 
     void trl$setTranslations(TranslationInfo translations);
 
-    @Nullable
-    TranslationInfo trl$getTranslations();
+    @Nullable TranslationInfo trl$getTranslations();
 }

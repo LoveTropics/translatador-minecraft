@@ -1,12 +1,12 @@
 package org.lovetropics.translatador_mc.translation;
 
 import com.google.common.collect.ImmutableMap;
-import net.minecraft.util.Util;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.StringRepresentable;
+import net.minecraft.util.Util;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.mixin.chat.ServerPlayerAccessor;
 
-import javax.annotation.Nullable;
 import java.util.Map;
 
 public enum LanguageCode implements StringRepresentable {
@@ -93,21 +93,18 @@ public enum LanguageCode implements StringRepresentable {
         }
     }
 
-    @Nullable
-    public static LanguageCode byId(final String id) {
+    public static @Nullable LanguageCode byId(final String id) {
         return CODEC.byName(id);
     }
 
-    @Nullable
-    public static LanguageCode byMinecraft(final String minecraftCode) {
+    public static @Nullable LanguageCode byMinecraft(final String minecraftCode) {
         if (minecraftCode.length() < 2) {
             return null;
         }
         return BY_MINECRAFT_PREFIX.get(minecraftCode.substring(0, 2));
     }
 
-    @Nullable
-    public static LanguageCode byPlayer(final ServerPlayer player) {
+    public static @Nullable LanguageCode byPlayer(final ServerPlayer player) {
         final String language = ((ServerPlayerAccessor) player).getLanguage();
         return byMinecraft(language);
     }

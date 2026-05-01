@@ -17,7 +17,5 @@ dependencies {
     compileOnly 'io.github.llamalad7:mixinextras-common:0.5.4'
     annotationProcessor 'io.github.llamalad7:mixinextras-common:0.5.4'
 
-    implementation 'com.github.spotbugs:spotbugs-annotations:4.9.8'
-
     implementation "org.lovetropics:translatador:$rootProject.ext.translatadorVersion"
 }

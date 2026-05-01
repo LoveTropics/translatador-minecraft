@@ -6,12 +6,12 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.resources.Identifier;
+import org.jspecify.annotations.Nullable;
 import org.lovetropics.translatador_mc.command.TranslatadorCommand;
 import org.lovetropics.translatador_mc.translation.LanguageCode;
 import org.lovetropics.translatador_mc.translation.TranslationService;
 import org.lovetropics.translatador_mc.translation.model.ModelRepository;
 
-import javax.annotation.Nullable;
 import java.nio.file.Path;
 import java.util.Objects;
 
@@ -19,14 +19,11 @@ public class TranslatadorMod {
     public static final String ID = "translatador_mc";
 
     // Debug constants
-    @Nullable
-    public static LanguageCode debugAlwaysTranslateTo = null;
+    public static @Nullable LanguageCode debugAlwaysTranslateTo = null;
     public static boolean isDevelopment;
 
-    @Nullable
-    private static ModelRepository modelRepository;
-    @Nullable
-    private static TranslationService translationService;
+    private static @Nullable ModelRepository modelRepository;
+    private static @Nullable TranslationService translationService;
 
     public static FontDescription location(final String path) {
         return new FontDescription.Resource(

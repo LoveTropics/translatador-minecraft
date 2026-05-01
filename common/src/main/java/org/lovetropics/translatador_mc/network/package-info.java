@@ -1,4 +1,2 @@
-@ParametersAreNonnullByDefault
+@org.jspecify.annotations.NullMarked
 package org.lovetropics.translatador_mc.network;
-
-import javax.annotation.ParametersAreNonnullByDefault;

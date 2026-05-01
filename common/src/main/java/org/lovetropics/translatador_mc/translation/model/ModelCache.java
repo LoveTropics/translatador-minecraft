@@ -8,7 +8,7 @@ import net.minecraft.util.FileUtil;
 import org.apache.commons.io.function.IOFunction;
 import org.apache.commons.io.input.TeeInputStream;
 
-import javax.annotation.Nullable;
+import org.jspecify.annotations.Nullable;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
@@ -30,8 +30,7 @@ public class ModelCache {
         return root.resolve(hashCode.toString());
     }
 
-    @Nullable
-    public byte[] load(final HashCode hashCode) throws IOException {
+    public byte @Nullable[] load(final HashCode hashCode) throws IOException {
         final Path path = getPath(hashCode);
         if (!Files.exists(path)) {
             return null;
