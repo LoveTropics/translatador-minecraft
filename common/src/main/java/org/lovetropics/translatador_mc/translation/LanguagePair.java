@@ -10,15 +10,15 @@ public record LanguagePair(LanguageCode source, LanguageCode target) {
     );
 
     public static DataResult<LanguagePair> parse(final String string) {
-        if (string.length() != 5) {
-            return DataResult.error(() -> "Expected language pair to be 5 characters: " + string);
+        if (string.length() != 4) {
+            return DataResult.error(() -> "Expected language pair to be 4 characters: " + string);
         }
         final String sourceId = string.substring(0, 2);
         final LanguageCode source = LanguageCode.CODEC.byName(sourceId);
         if (source == null) {
             return DataResult.error(() -> "Unrecognized source language: " + sourceId);
         }
-        final String targetId = string.substring(3);
+        final String targetId = string.substring(2);
         final LanguageCode target = LanguageCode.CODEC.byName(targetId);
         if (target == null) {
             return DataResult.error(() -> "Unrecognized target language: " + targetId);
@@ -28,6 +28,6 @@ public record LanguagePair(LanguageCode source, LanguageCode target) {
 
     @Override
     public String toString() {
-        return source.getSerializedName() + "-" + target.getSerializedName();
+        return source.getSerializedName() + target.getSerializedName();
     }
 }

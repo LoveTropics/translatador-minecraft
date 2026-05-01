@@ -20,7 +20,7 @@ public record ModelConfig(String yamlConfig, File model, File sourceVocab, Optio
             Status.CODEC.optionalFieldOf("status", Status.PRODUCTION).forGetter(ModelConfig::status)
     ).apply(i, ModelConfig::new));
 
-    public record File(URI url, HashCode sha256) {
+    public record File(URI url, HashCode sha256, long size) {
         private static final Codec<URI> URI_CODEC = Codec.STRING.comapFlatMap(string -> {
             try {
                 return DataResult.success(new URI(string));
@@ -32,7 +32,8 @@ public record ModelConfig(String yamlConfig, File model, File sourceVocab, Optio
 
         public static final Codec<File> CODEC = RecordCodecBuilder.create(i -> i.group(
                 URI_CODEC.fieldOf("url").forGetter(File::url),
-                HASH_CODE_CODEC.fieldOf("sha256").forGetter(File::sha256)
+                HASH_CODE_CODEC.fieldOf("sha256").forGetter(File::sha256),
+                Codec.LONG.fieldOf("size").forGetter(File::size)
         ).apply(i, File::new));
     }
 
