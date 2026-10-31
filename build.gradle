@@ -2,6 +2,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.141' apply false
     id 'com.gradleup.shadow' version '9.4.1' apply false
     id 'org.jetbrains.gradle.plugin.idea-ext' version '1.3'
+    id 'maven-publish'
 }
 
 ext {
@@ -11,7 +12,7 @@ ext {
 
 tasks.register('generateModManifests') {
     final def expandProps = [
-            'version'                      : version,
+            'version'                      : mod_version,
             'group'                        : project.group,
             'minecraft_version'            : minecraft_version,
             'minecraft_version_range'      : minecraft_version_range,
@@ -57,13 +58,15 @@ tasks.register('generateModManifests') {
 subprojects {
     apply plugin: 'java-library'
 
+    version = "$mod_version-SNAPSHOT"
+
     java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
     repositories {
         mavenCentral()
         maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
         maven {
-            url = 'https://maven.gegy.dev/releases/'
+            url = 'https://maven.lovetropics.org/releases/'
             content { includeGroup 'org.lovetropics' }
         }
         maven {

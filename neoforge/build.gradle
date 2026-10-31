@@ -1,6 +1,7 @@
 plugins {
     id 'com.gradleup.shadow'
     id 'net.neoforged.moddev'
+    id 'maven-publish'
 }
 
 base {
@@ -70,4 +71,29 @@ tasks.named('jar', Jar).configure {
 
 tasks.named('build').configure {
     dependsOn shadowJar
+}
+
+def env = System.getenv()
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            artifactId rootProject.name
+            from components.java
+        }
+    }
+
+    repositories {
+        if (env.MAVEN_URL) {
+            maven {
+                credentials {
+                    username env.MAVEN_USERNAME
+                    password env.MAVEN_PASSWORD
+                }
+                url env.MAVEN_URL
+            }
+        } else {
+            mavenLocal()
+        }
+    }
 }
